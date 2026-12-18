@@ -1,0 +1,17 @@
+{
+  "name": "dgt-promotional-campaign-notification",
+  "displayName": "Thông báo và đăng ký chương trình khuyến mại với Sở Công Thương",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-promotional-campaign-notification",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thông báo và đăng ký chương trình khuyến mại với Sở Công Thương - phân loại hình thức khuyến mại | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-promotional-campaign-notification cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-promotional-campaign-notification"
+  ]
+}
